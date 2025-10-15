@@ -1,0 +1,11 @@
+[project]
+name = "workout-planner"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "google-api-python-client>=2.184.0",
+    "openai>=2.3.0",
+    "python-dotenv>=1.1.1",
+]
